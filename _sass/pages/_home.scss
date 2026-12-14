@@ -67,7 +67,7 @@
           @extend %muted;
 
           p {
-            @extend %text-clip;
+            //line removed to allow longer descriptions in cards on frontpage without truncating: @extend %text-clip;
 
             line-height: 1.5;
             margin: 0;
