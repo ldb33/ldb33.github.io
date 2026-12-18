@@ -36,10 +36,7 @@ Summary text
 ## Web
 ---
 
-{% include_relative challenges/web/baby_claude.md %}
-
 {% include_relative challenges/web/santa_tinder.md %}
-
 
 ## CORS Gaunlet (Web)
 ---
