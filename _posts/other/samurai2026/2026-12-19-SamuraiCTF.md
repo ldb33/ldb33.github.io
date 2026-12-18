@@ -38,5 +38,7 @@ Summary text
 
 {% include_relative challenges/web/santa_tinder.md %}
 
+{% include_relative challenges/web/workshop_breakroom.md %}
+
 ## CORS Gaunlet (Web)
 ---
