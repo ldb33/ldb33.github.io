@@ -3,7 +3,7 @@ layout: post
 title: "Samurai CTF 2026"
 date: 2026-12-12
 categories: other
-tags: tag1 tag2
+tags: outpost24 ctf cve python-pickle web
 permalink: /:categories/samurai2026
 media_subpath: /assets/other/samurai2026
 image:
@@ -13,7 +13,11 @@ description: Santa has been drained of his Christmas spirit, and Christmas has b
 
 # Summary
 
-Summary text
+<img src="/flaggfirman.png" width="800">
+
+Samurai CTF 2026 ran from **2026-12-11** to **2026-12-18** and was organized by [Outpost24](https://outpost24.com/){:target="_blank"}.
+I managed to collect 46/87 flags, and placed third overall.
+
 
 ## Warm-up Challenges
 ---
@@ -41,6 +45,8 @@ Summary text
 {% include_relative challenges/web/workshop_breakroom.md %}
 
 {% include_relative challenges/web/santas_wishlist_registry.md %}
+
+{% include_relative challenges/web/north_pole_dispatch.md %}
 
 ## CORS Gaunlet (Web)
 ---
