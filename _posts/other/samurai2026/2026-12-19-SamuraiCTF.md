@@ -40,5 +40,7 @@ Summary text
 
 {% include_relative challenges/web/workshop_breakroom.md %}
 
+{% include_relative challenges/web/santas_wishlist_registry.md %}
+
 ## CORS Gaunlet (Web)
 ---
