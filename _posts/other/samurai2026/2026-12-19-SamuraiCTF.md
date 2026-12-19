@@ -35,6 +35,7 @@ I managed to collect 46/87 flags, and placed third overall.
 
 {% include_relative challenges/pwn/operation_coal_origins.md %}
 
+{% include_relative challenges/pwn/krampus_mode.md %}
 
 ## Linux
 ---
