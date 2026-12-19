@@ -178,7 +178,7 @@ print(p.recvall().decode())
 Run the exploit and collect the flag.
 
 ```terminal
-ldb33㉿kali $ python3 exploit_readup.py 
+ldb33㉿kali $ python3 exploit.py 
 [+] Opening connection to coal-chute.samurai.nu on port 1339: Done
 [+] Receiving all data: Done (106B)
 [*] Closed connection to coal-chute.samurai.nu port 1339
