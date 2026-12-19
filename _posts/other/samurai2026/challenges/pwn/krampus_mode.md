@@ -75,7 +75,7 @@ static void send_letter(void)
 }
 ```
 
-What stands out immediately is that on line 12 in this code block, the program is reading into just part of the struct, but passing the size of the entire struct. The probem is that the size of the struct is of course bigger than the buffer, because the struct contains the whole buffer + extra. This means that we can fill the whole buffer, and overflow into the rest of the struct, so we control both `santa_points` and `krampus_points`.
+What stands out immediately is that on line 12 in this code block, the program is reading into just part of the struct, but passing the size of the entire struct. The problem is that the size of the struct is of course bigger than the buffer, because the struct contains the whole buffer + extra. This means that we can fill the whole buffer, and overflow into the rest of the struct, so we control both `santa_points` and `krampus_points`.
 
 Next, we take a look at the **Replace coal** function
 
@@ -186,7 +186,7 @@ payload = b'A'*64 + p64(1) + p64(2000000000-1)
 
 Now we just need to script this up and collect the flag. Pwntools has a lot of functions for making everything we need easier, like opening remote connections and sending/waiting for input. `process()` is used to open a process on your machine, while `remote()` is used to open a remote connection. 
 
-I added a lot of comments to my script to explain the purpose, additionaly [here](https://docs.pwntools.com/en/stable/about.html){:target="_blank"} is the pwntools docs.
+I added a lot of comments to my script to explain the purpose, additionally [here](https://docs.pwntools.com/en/stable/about.html){:target="_blank"} is the pwntools docs.
 
 ```python
 from pwn import * 
@@ -201,7 +201,7 @@ p.recvuntil(b'> ')
 p.sendline(b'2')
 
 # fill buffer + santa_points + krampus_points
-payload = b'A'*64 + p64(101) + p64(0)
+payload = b'A'*64 + p64(100) + p64(0)
 p.sendline(payload)
 
 # Wait for prompt
