@@ -13,7 +13,7 @@ description: Santa has been drained of his Christmas spirit, and Christmas has b
 
 # Summary
 
-<img src="/flaggfirman.png" width="800">
+<img src="/flaggfirman.png" alt="flaggfirman" width="800">
 
 Samurai CTF 2026 ran from **2026-12-11** to **2026-12-18** and was organized by [Outpost24](https://outpost24.com/){:target="_blank"}.
 I managed to collect 46/87 flags, and placed third overall.

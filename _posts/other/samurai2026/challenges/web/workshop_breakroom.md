@@ -16,7 +16,8 @@ There is nothing to really go off here, so my hunch is that the solution has to 
 
 Looking at the Firefox extension **Wappalyzer**, we see that it identifies the NextJS version as 15.2.2 which falls in the range of vulnerable NextJS versions.
 
-<img src="/workshop_breakroom/wappalyzer.png" width="400">
+<img src="/workshop_breakroom/wappalyzer.png" alt="NextJS version in Wappalyzer" width="400">
+_NextJS version in Wappalyzer_
 
 I don't know the details of this vulnerability, but it has to do with how NextJS trusts and handles the `x-middleware-subrequest` http header. An attacker can add the header themselves and bypass authentication. In [this](https://projectdiscovery.io/blog/nextjs-middleware-authorization-bypass){:target="_blank"} blog we can read about the vulnerability, and see that the value of the header should be `middleware:middleware:middleware:middleware:middleware` for NextJS versions 13.2.0 and later.
 
