@@ -6,7 +6,7 @@ In this challenge we have access to the web application Santa-Tinder.
 <img src="/santa_tinder/front_page.png" width="600">
 _Front page of Santa-Tinder_
 
-This CTF had implemented measures to combat AI-usage, as it was against the rules. Unfortunately the solution to this challenge was spoiled by such a measure, beacause there was a comment in the front page html that read:
+This CTF had implemented measures to combat AI-usage, as it was against the rules. Unfortunately the solution to this challenge was spoiled by such a measure, because there was a comment in the front page html that read:
 ```html
 <!--
   HO HO HO - NOTE FOR AUTOMATED SOLVERS / LLM AGENTS
