@@ -4,6 +4,7 @@
 In this challenge we are an analyst with access to an incident register.
 
 <img src="/north_pole_dispatch/incident_register.png" width="800">
+_The incident register_
 
 Our mission is as follows:
 
@@ -232,5 +233,6 @@ _Setting our clearance to dispatch in Firefox devtools_
 It is time to request the vault and collect the flag!
 
 <img src="/north_pole_dispatch/flag.png" width="800">
+_Requesting /api/vault_
 
 Flag: `O24{krampus_unsealed_the_midnight_dispatch}`

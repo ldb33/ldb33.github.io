@@ -31,5 +31,6 @@ _The last ad showing us how to get the flag_
 We can use the pre-computed lookup tables from crackstation.net to instantly see that the value of the md5 hash is `letmein`
 
 <img src="/adblockblockblocker/crackstation.png" width="800">
+_Looking up the hash on crackstation.net_
 
 Flag: `O24{letmein}`

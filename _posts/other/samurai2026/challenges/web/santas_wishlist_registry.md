@@ -35,6 +35,7 @@ _Trying to read arbitrary file_
 Interestingly, if we enter just a single dot we get a directory listing showing wishlist.txt. This confirms to me that we need to bypass the input filtering to escape the directory and read a secret file.
 
 <img src="/santas_wishlist_registry/single_dot.png" width="600">
+_Directory listing_
 
 I tried different ways to encode my input and did research on filter evasion, but with no success. It seems that any input containing a slash or two dots in a row triggers the filter, and no way of obfuscating the input worked.
 
@@ -43,13 +44,16 @@ I was stuck here for a long time before I started realizing that the solution mu
 When I entered `../`, the output was two presents and a christmas tree.
 
 <img src="/santas_wishlist_registry/dots_and_slashes_emoji.png" width="600">
+_Dots and slashes as name_
 
 If we put these emojis in the `list` parameter on the wish page, we see a directory listing of the parent directory.
 
 <img src="/santas_wishlist_registry/escaped_directory.png" width="600">
+_Directory listing of parent directory_
 
 Now we can enumerate the file system by replacing dots with presents and slashes with christmas trees. We find the flag in `../nice/flag.txt`.
 
 <img src="/santas_wishlist_registry/flag.png" width="600">
+_Reading the flag_
 
 Flag: `O24{g!v3_7h3_3lve$_3moJI$_4Nd_ThEy_tRAv3rS3_TH3_w0r1D}`
