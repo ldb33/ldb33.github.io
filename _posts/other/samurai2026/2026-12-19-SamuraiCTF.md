@@ -48,5 +48,7 @@ I managed to collect 46/87 flags, and placed third overall.
 
 {% include_relative challenges/web/north_pole_dispatch.md %}
 
+{% include_relative challenges/web/personnel_files.md %}
+
 ## CORS Gaunlet (Web)
 ---
