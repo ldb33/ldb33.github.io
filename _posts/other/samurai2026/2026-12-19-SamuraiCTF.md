@@ -1,9 +1,9 @@
 ---
 layout: post
 title: "Samurai CTF 2026"
-date: 2026-12-12
+date: 2026-12-19
 categories: other
-tags: outpost24 ctf cve python-pickle web
+tags: outpost24 ctf cve python-pickle web binary-exploitation
 permalink: /:categories/samurai2026
 media_subpath: /assets/other/samurai2026
 image:
