@@ -3,7 +3,7 @@
 
 In this challenge we are an analyst with access to an incident register.
 
-<img src="/north_pole_dispatch/incident_register.png" width="800">
+<img src="/north_pole_dispatch/incident_register.png" alt="The incident register" width="800">
 _The incident register_
 
 Our mission is as follows:
@@ -31,7 +31,7 @@ We see a reference to finding **4102**, but the finding is not present in the in
 
 Here is an example of the findings api to look at finding 4101.
 
-<img src="/north_pole_dispatch/findings_api_example.png" width="800">
+<img src="/north_pole_dispatch/findings_api_example.png" alt="Findings api request in Burpsuite" width="800">
 _Findings api request in Burpsuite_
 
 We can try to change the endpoint from `/api/findings/4101` to `/api/findings/4102` but we just get one of two error message responses.
@@ -149,7 +149,7 @@ Okay, so we just pass the url we want to request, and the options object is used
 
 Now we can just paste the functions in the devtools console and call the `request()` function directly, no need to do anything fancy.
 
-<img src="/north_pole_dispatch/request_finding_4102_console.png" width="800">
+<img src="/north_pole_dispatch/request_finding_4102_console.png" alt="Requesting the missing finding from devtools console" width="800">
 _Requesting the missing finding from devtools console_
 
 In the response we can read this message, labeled internalNote:
@@ -162,12 +162,12 @@ then try the vault again.
 
 To find the profile settings, click the analysts name in the web portal.
 
-<img src="/north_pole_dispatch/click_to_open_settings.png" width="800">
+<img src="/north_pole_dispatch/click_to_open_settings.png" alt="Click to open settings in the web portal" width="800">
 _Click to open settings in the web portal_
 
 Just like the note said, the settings contain our name and locale.
 
-<img src="/north_pole_dispatch/settings.png" width="600">
+<img src="/north_pole_dispatch/settings.png" alt="Settings in the web portal" width="600">
 _Settings in the web portal_
 
 When we click to open settings, we also observe a request to `/api/profile` that responds with:
@@ -197,7 +197,7 @@ async function loadVault() {
 
 Let's try to request it with the `request()` function.
 
-<img src="/north_pole_dispatch/requesting_vault_1.png" width="600">
+<img src="/north_pole_dispatch/requesting_vault_1.png" alt="Requesting /api/vault from devtools console" width="600">
 _Requesting /api/vault from devtools console_
 
 It is now clear what we need to do. We need "dispatch" clearance to request the vault, but as we saw in the profile api response our clearance is "field". The internal notes also stated that we may be able to set our clearance.
@@ -227,12 +227,12 @@ request("/api/profile", { method: 'PATCH', body })
 
 Our clearance is now set to dispatch.
 
-<img src="/north_pole_dispatch/setting_clearance.png" width="800">
+<img src="/north_pole_dispatch/setting_clearance.png" alt="Setting our clearance to dispatch in Firefox devtools" width="800">
 _Setting our clearance to dispatch in Firefox devtools_
 
 It is time to request the vault and collect the flag!
 
-<img src="/north_pole_dispatch/flag.png" width="800">
+<img src="/north_pole_dispatch/flag.png" alt="Requesting /api/vault" width="800">
 _Requesting /api/vault_
 
 Flag: `O24{krampus_unsealed_the_midnight_dispatch}`

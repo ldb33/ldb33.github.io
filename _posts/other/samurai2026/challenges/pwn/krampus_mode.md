@@ -231,7 +231,7 @@ p.sendline(b'4')
 > Tip! Run your pwntools exploit scripts with the DEBUG command line argument to see everything that's going on, like bytes sent and received.
 {: .prompt-tip }
 
-<img src="/krampus_mode/flag.png" width="800">
+<img src="/krampus_mode/flag.png" alt="Running the exploit script" width="800">
 _Running the exploit script_
 
 Flag: `O24{kr4mpus_g0t_pwn3d_merry_0verfl0w}`

@@ -3,7 +3,7 @@
 
 In this warmup web challenge we are given a link to a webpage. It is a meme-template generator website.
 
-<img src="/mememas/frontpage.png" width="600">
+<img src="/mememas/frontpage.png" alt="MemeMas Frontpage" width="600">
 _MemeMas Frontpage_
 
 #### Flag 1
@@ -11,7 +11,7 @@ _MemeMas Frontpage_
 
 Navigating the site, we can only see the option to login, but we do not have any credentials.
 
-<img src="/mememas/login.png" width="600">
+<img src="/mememas/login.png" alt="MemeMas login page" width="600">
 _MemeMas login page_
 
 Logically, we can suspect that there may be a registration endpoint too. Just because the website isn't linking to the endpoint, doesn't mean that it doesn't exist. Since the login page is `/login`, the most obvious guess is `/register`, which works. There is also the option to bruteforce directories.
@@ -38,7 +38,7 @@ register                [Status: 200, Size: 4034, Words: 496, Lines: 103, Durati
 
 This is where we will find the first flag. At the time of writing this, there were more than double as many solves for flag two than flag one, which highlights the importance of thorough enumeration as the second flag can be found without ever finding the registration endpoint. It is a good habit to always check the source code for comments.
 
-<img src="/mememas/register_source_code.png" width="600">
+<img src="/mememas/register_source_code.png" alt="MemeMas registration page source code" width="600">
 _MemeMas registration page source code_
 
 We find the first flag: `O24{H0_H0_H0_H1DD3N_S1GNUP_P4G3}`
@@ -62,7 +62,7 @@ SELECT id, username FROM users WHERE username = 'admin' -- -' AND password = 'x'
 
 We can now login as admin and retrieve the flag.
 
-<img src="/mememas/logged_in_as_admin.png" width="600">
+<img src="/mememas/logged_in_as_admin.png" alt="Logged in as admin after SQL Injection" width="600">
 _Logged in as admin after SQL Injection_
 
 Flag 2: `O24{N4UGHTY_SQL1_M4D3_M3_4DM1N}`
@@ -72,14 +72,14 @@ Flag 2: `O24{N4UGHTY_SQL1_M4D3_M3_4DM1N}`
 
 Logged in to the website, we have the option to create new memes from templates, and to import memes into the meme editor from a share link.
 
-<img src="/mememas/logged_in.png" width="800">
+<img src="/mememas/logged_in.png" alt="MemeMas Gallery" width="800">
 _MemeMas Gallery_
 
 Note that the second template isn't actually a meme, but a _hint_.
 
 We can edit our hilarious meme, and press **Get share link** to generate a link that is ready to be imported.
 
-<img src="/mememas/editing_template.png" width="600">
+<img src="/mememas/editing_template.png" alt="Getting a share link in the meme editor" width="600">
 _Getting a share link in the meme editor_
 
 The link looks like this
@@ -109,7 +109,7 @@ We don't need to understand the structure of a python pickle, we just need to re
 
 We can view the content of the pickle using an online pickle viewer, I found one by **DevToolLab** where we can just paste the base64 string.
 
-<img src="/mememas/viewing_pickle.png" width="800">
+<img src="/mememas/viewing_pickle.png" alt="Viewing the pickle content" width="800">
 _Viewing the pickle content_
 
 We can see the structure of the python object. The next step is to recreate the python object, edit the `title` in the dict, dump the object using `pickle.dumps`, and see if the server accepts our payload.
@@ -172,12 +172,12 @@ print(code)
 ```
 
 We run the script to get the code, and load it on the website. 
-<img src="/mememas/load_meme.png" width="800">
+<img src="/mememas/load_meme.png" alt="Loading our python pickle" width="800">
 _Loading our python pickle_
 
 We can see that the temple editor loads with our edited title, so our payload works.
 
-<img src="/mememas/meme_editor_new_title.png" width="800">
+<img src="/mememas/meme_editor_new_title.png" alt="Checking the output of the loaded meme template" width="800">
 _Checking the output of the loaded meme template_
 
 
@@ -255,7 +255,7 @@ gASVhwEAAAAAAAB9lCiMBWl0ZW1zlF2UKH2UKIwEdGV4dJSMAJSMAXiURz_gAAAAAAAAjAF5lEc_uZmZ
 
 We can see that the output of `ls -la` is placed in the meme title.
 
-<img src="/mememas/RCE.png" width="800">
+<img src="/mememas/RCE.png" alt="RCE output in the meme Title" width="800">
 _RCE output in the meme Title_
 
 Here it is in a more readable format:

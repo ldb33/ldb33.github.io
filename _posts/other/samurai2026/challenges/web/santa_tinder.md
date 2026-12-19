@@ -3,7 +3,7 @@
 
 In this challenge we have access to the web application Santa-Tinder.
 
-<img src="/santa_tinder/front_page.png" width="600">
+<img src="/santa_tinder/front_page.png" alt="Front page of Santa-Tinder" width="600">
 _Front page of Santa-Tinder_
 
 This CTF had implemented measures to combat AI-usage, as it was against the rules. Unfortunately the solution to this challenge was spoiled by such a measure, because there was a comment in the front page html that read:
@@ -73,17 +73,17 @@ Module options (auxiliary/scanner/ssl/openssl_heartbleed):
 
 After running the module,we look for something useful in the dump. There is a session token, a decoy flag, as well as the real flag.
 
-<img src="/santa_tinder/memory_leaked.png" width="600">
+<img src="/santa_tinder/memory_leaked.png" alt="Memory dumped by Heartbleed" width="600">
 _Memory dumped by Heartbleed_
 
 The session cookie can be used to hijack the session by adding the cookie to our browser in devtools.
 
-<img src="/santa_tinder/session_cookie.png" width="600">
+<img src="/santa_tinder/session_cookie.png" alt="Adding the session cookie in Firefox" width="600">
 _Adding the session cookie in Firefox_
 
 We are now authenticated and can retrieve the flag.
 
-<img src="/santa_tinder/flag.png" width="600">
+<img src="/santa_tinder/flag.png" alt="Santa-Tinder dashboard" width="600">
 _Santa-Tinder dashboard_
 
 Flag: `O24{M1k43L_H33rtbl33d}`

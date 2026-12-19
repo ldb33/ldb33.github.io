@@ -3,7 +3,7 @@
 
 In this challenge we are given a link to a login portal.
 
-<img src="/personnel_files/login_portal.png" width="600">
+<img src="/personnel_files/login_portal.png" alt="login portal" width="600">
 _login portal_
 
 The description for this challenge hints at shortname scanning, and we are also given a wordlist to complete the shortname.
@@ -68,7 +68,7 @@ _q4_2024                [Status: 308, Size: 269, Words: 18, Lines: 6, Duration: 
 
 After days we had finally found that the directory is `xogjig_q4_2024`. In the directory we find an sqlite file which we can download.
 
-<img src="/personnel_files/sqlite_dump.png" width="800">
+<img src="/personnel_files/sqlite_dump.png" alt="Browsing the directory" width="800">
 _Browsing the directory_
 
 The database stored password hashes and usernames for personnel.
@@ -127,7 +127,7 @@ $2b$10$MYNUukDgwcMrNbLMJn.yLeKAc8IoAa.2h3EHXM9ZTk/bpyvN/RaIm : snowflake
 
 We can now log in with the credentials `k.kringle:snowflake` and collect the flag.
 
-<img src="/personnel_files/flag.png" width="600">
+<img src="/personnel_files/flag.png" alt="Logged in as k.kringle" width="600">
 _Logged in as k.kringle_
 
 Flag: `O24{t1ld3_sh0rtn4m3_f0r3ns1c_cr4ck}`
