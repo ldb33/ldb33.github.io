@@ -22,6 +22,8 @@ I managed to collect 46/87 flags, and placed third overall.
 ## Warm-up Challenges
 ---
 
+{% include_relative challenges/warmup/adblockblockblocker.md %}
+
 {% include_relative challenges/warmup/mememas.md %}
 
 
