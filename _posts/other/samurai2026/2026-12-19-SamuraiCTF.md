@@ -37,6 +37,8 @@ I managed to collect 46/87 flags, and placed third overall.
 
 {% include_relative challenges/pwn/krampus_mode.md %}
 
+{% include_relative challenges/pwn/santas_coal_chute.md %}
+
 ## Linux
 ---
 
