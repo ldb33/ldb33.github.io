@@ -71,7 +71,7 @@ After days we had finally found that the directory is `xogjig_q4_2024`. In the d
 <img src="/personnel_files/sqlite_dump.png" width="800">
 _Browsing the directory_
 
-The database stored password hashes and usernames for personnel. We can dump the hashes and attempt to crack them.
+The database stored password hashes and usernames for personnel.
 
 ```terminal
 ldb33㉿kali $ sqlite3 northpole_personnel_dump.sqlite
@@ -107,8 +107,6 @@ m.mistletoe:$2b$10$mvQS8tSUnBT2siAMNJYM0.kGWdC32tvcCPgil.VB5nDZn549ocY.2
 c.carol:$2b$10$Q1shWow30PmaW97.OxfcjOFACAzhbxIOp6Mtl.7BduhYKt4PTWUTy
 ```
 
-In a CTF, if we are supposed to bruteforce a password or crack a hash, the password is usually present in `rockyou.txt`.
-
 These hashes look like bcrypt but when I don't know and when I want to confirm, I usually use the tool [haiti](https://github.com/noraj/haiti) which lists the top possibilities.
 ```terminal
 ldb33㉿kali $ haiti '$2b$10$r8d2bDBNV6B6jLuxMN//Rem/.kTL7WoJvD0cOu8D1EVYRdFvrslVG'
@@ -118,7 +116,7 @@ Woltlab Burning Board 4.x
 bcrypt(sha256($pass)) / bcryptsha256 [HC: 30600]
 ```
 
-The hashes are bcrypt and can be cracked with hashcat mode 3200.
+The hashes are bcrypt and can be cracked with hashcat mode 3200. In a CTF, if we are supposed to bruteforce a password or crack a hash, the password is usually present in `rockyou.txt`.
 
 ```terminal
 ldb33㉿kali $ hashcat hashes.txt -w /usr/share/wordlists/rockyou.txt -m 3200

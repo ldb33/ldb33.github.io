@@ -20,7 +20,7 @@ _After making our wish_
 
 There is a parameter called `list` with the value `wishlist.txt` in the URL, so here I was thinking about **Local File Inclusion** (LFI) to access another file than `wishlist.txt`.
 
-To test LFI on Linux systems we typically use world-readable files like `/etc/passwd`. World-readable means that all users have sufficient permission to read that file. If we tried to read a file that we don't have permission to read, we might end up thinking LFI is not possible when we just lacked permissions on a specific file.
+To test LFI, we typically use world-readable files like `/etc/passwd` on Linux systems. World-readable means that all users have sufficient permission to read that file. If we tried to read a file that we don't have permission to read, we might end up thinking LFI is not possible when we just lacked permissions on a specific file.
 
 However, when we try to read `/etc/passwd` the server detects our hacking attempt.
 
@@ -36,7 +36,7 @@ Interestingly, if we enter just a single dot we get a directory listing showing 
 
 <img src="/santas_wishlist_registry/single_dot.png" width="600">
 
-I tried different ways to encode my input and did research on filter evasion, but with no success. It seems that any input containing a slash or a two dots in a row triggers the filter, and no way of obfuscating the input worked.
+I tried different ways to encode my input and did research on filter evasion, but with no success. It seems that any input containing a slash or two dots in a row triggers the filter, and no way of obfuscating the input worked.
 
 I was stuck here for a long time before I started realizing that the solution must have something to do with the emoji encoding we saw earlier. If our name is encoded into emojis, what if emojis are decoded back to characters? I went back to the front page to find out what emojis dots and slashes are translated into.
 
